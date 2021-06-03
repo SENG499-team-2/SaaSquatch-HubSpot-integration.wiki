@@ -5,6 +5,8 @@ The Processes page has everything related to SENG 499 Team 2's development proce
 
 ## Pull Requests
 
+## Git Branching Model
+
 ## Stand Up
 Team members need to answer the following three questions for every stand up:
 
