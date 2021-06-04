@@ -32,4 +32,5 @@ Each ticket we write should able to be shipped without being blocked by any othe
 Take ownership of the task and the deadline. Work with your scrum master to assign a deadline that feels reasonable. Also, gauge the tickets difficulty in the form of story points. Story points are used to estimate the difficulty of implementing a given user story, which is an abstract measure of effort required to implement it. In simple terms, a story point is a number that tells the team about the difficulty level of the story. Difficulty could be related to complexities, risks, and efforts involved [2]. As for testing, each ticket must have a given when then acceptance criteria. Furthermore, these criteria should also appear in the test files relevant to the feature.
 
 [1] https://www.heady.io/blog/foundations-of-agile-ticket-writing-a-4-part-series#
+
 [2] https://www.visual-paradigm.com/scrum/what-is-story-point-in-agile/
