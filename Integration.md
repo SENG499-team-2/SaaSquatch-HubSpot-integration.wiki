@@ -3,7 +3,7 @@
 The SaaSquatch-Hubspot-integration is an integration inside of SaaSquach for linking to a user's Hubspot account.
 
 # Features
-User stories for features are available in the `/features` directory.
+User stories for features are available in the `/features` directory as Cucumber feature files.
 
 # Technologies
 
