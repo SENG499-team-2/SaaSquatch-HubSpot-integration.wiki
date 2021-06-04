@@ -12,7 +12,9 @@ The SaaSquatch-Hubspot-integration is an integration inside of SaaSquach for lin
 * Node.js
 * Express
 * Typescript
-* axios
+
+For sending http/https requests:
+* Axios
 
 ## Testing
 * Cucumber
