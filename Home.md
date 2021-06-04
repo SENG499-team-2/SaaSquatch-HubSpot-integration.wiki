@@ -3,12 +3,13 @@ The Wiki contains details about the integrations functionality and our processes
 
 ## Integrations
 Contains the following topics:
-* Introduction
-* Technologies
+* [Technologies](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Integration#technologies)
 
 ## Processes
 Contains the following topics:
-* Writing Trello Cards
-* Pull Requests
-* Stand up
+* [Writing Trello Cards](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Processes#writing-trello-cards)
+* [Ticket Estimation](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Processes#ticket-estimation)
+* [Pull Requests](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Processes#pull-requests)
+* [Git Branching Model](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Processes#git-branching-model)
+* [Stand up](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Processes#stand-up)
 
