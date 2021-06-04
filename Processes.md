@@ -14,6 +14,19 @@ Velocity will be calculated at the end of each sprint.
 
 ## Pull Requests
 
+### Main Branch
+
+All pull requests into the main branch must be reviewed by at least two developers. 
+
+If you are the second person to review a pull request and you have no concerns then accept the pull request.
+If you do have concerns reject the changes and add a comment describing your concern.
+
+Scrum masters should coordinate with their teams when they are ready to make a pull request to the main branch. Anyone can check changes into the main branch and pull requests should be reviewed within two days of them being posted.
+
+### Team Level
+
+When a developer finishes a feature on their branch they submit a pull request to their team's branch. Then at least one other developer on that team will review and check in those changes.
+
 ## Git Branching Model
 
 ### The Main Branch
