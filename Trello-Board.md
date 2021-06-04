@@ -2,7 +2,7 @@
 
 ### Unassigned tickets
 1. Team colour associated with the ticket
-2. story points
+2. story points (see Estimable and Testable)
 3. Gherkin acceptance criteria 
 4. Placed in sprint list or backlog
 
