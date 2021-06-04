@@ -19,7 +19,7 @@ If the ticket is not urgent it can be estimated and assigned at the next sprint 
 If you discover a ticket you've been given is too large to be captured by one card, break down the tickets into as many cards as needed and coordinate with you Scrum master to assign and prioritize the tickets.
 
 ## Ticket Estimation
-We'll use [Story points](https://www.scrum-tips.com/agile/scrum-agile/scrumtheory/definition-story-points/) for ticket estimation. We'll use a scale of 1-100 where 100 is the highest possible effort and 1 is the lowest possible effort. When using story points consider the following 3 factors when making an estimate:
+We'll use [Story points](https://www.scrum-tips.com/agile/scrum-agile/scrumtheory/definition-story-points/) for ticket estimation. We'll use the fibonacci numbers: 1, 2, 3, 5, 8, etc.. When using story points consider the following 3 factors when making an estimate:
 
 * Complexity
 * Uncertainty
