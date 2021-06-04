@@ -28,7 +28,7 @@ The main branch is never to be left in a state that is known to have conflicts. 
 
 Every team will have one branch with the same name as their team. If at the end of a Sprint a team is dissolved or renamed, their branch is to be merged into the main branch and deleted.
 
-Teams are free to do what they want with their branch. Each member will checkout their own branch from the team branch. Frequent integration is encouraged as it will help with integrate all of the team branches.
+Each member will checkout their own branch from the team branch. Frequent integration is encouraged as it will help with integrate all of the team branches.
 
 ## Stand Up
 Team members need to answer the following three questions for every stand up:
