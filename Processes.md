@@ -3,6 +3,15 @@ The Processes page has everything related to SENG 499 Team 2's development proce
 
 ## Writing Trello Cards
 
+## Ticket Estimation
+We'll use [Story points](https://www.scrum-tips.com/agile/scrum-agile/scrumtheory/definition-story-points/) for ticket estimation. We'll use a scale of 1-100 where 100 is the highest possible effort and 1 is the lowest possible effort. When using story points consider the following 3 factors when making an estimate:
+
+* Complexity
+* Uncertainty
+* Effort
+
+Velocity will be calculated at the end of each sprint.
+
 ## Pull Requests
 
 ## Git Branching Model
