@@ -3,6 +3,21 @@ The Processes page has everything related to SENG 499 Team 2's development proce
 
 ## Writing Trello Cards
 
+Trello cards are used for tracking tickets which are actionable items that are to be completed by team members.
+
+When writing a Trello follow these steps:
+1. Choose an appropriate template for the ticket you're writing
+2. Fill out the Description and Acceptance Criteria
+3. Place the card into the Backlog
+
+### Adding A Ticket In The Middle Of A Sprint
+
+If the ticket is not urgent it can be estimated and assigned at the next sprint meeting. If the ticket is urgent please notify the Scrum master for your team and plan to schedule the ticket.
+
+### A Ticket Is Too Large
+
+If you discover a ticket you've been given is too large to be captured by one card, break down the tickets into as many cards as needed and coordinate with you Scrum master to assign and prioritize the tickets.
+
 ## Ticket Estimation
 We'll use [Story points](https://www.scrum-tips.com/agile/scrum-agile/scrumtheory/definition-story-points/) for ticket estimation. We'll use a scale of 1-100 where 100 is the highest possible effort and 1 is the lowest possible effort. When using story points consider the following 3 factors when making an estimate:
 
