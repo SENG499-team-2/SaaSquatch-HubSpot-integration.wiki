@@ -10,7 +10,7 @@
 1. placed in the "doing" or "done" list
 2. Assignee is responsible for completion by due date or notifying scrum master of delay/blockage
 
-## Writing Agile tickets
+## Writing Agile tickets [1]
 **1. Value**
 
 Each ticket should be tied to the value of the product. If asked, why are you working on this ticket you should be able to state the value that the ticket provides to the overall project. Better yet, write the value in your ticket as a user story:
@@ -29,6 +29,7 @@ Each ticket we write should able to be shipped without being blocked by any othe
 
 **4. Estimable and Testable**
 
-Take ownership of the task and the deadline. Work with your scrum master to assign a deadline that feels reasonable. Also, gauge the tickets difficulty in the form of story points. Story points are used to estimate the difficulty of implementing a given user story, which is an abstract measure of effort required to implement it. In simple terms, a story point is a number that tells the team about the difficulty level of the story. Difficulty could be related to complexities, risks, and efforts involved. As for testing, each ticket must have a given when then acceptance criteria. Furthermore, these criteria should also appear in the test files relevant to the feature.
+Take ownership of the task and the deadline. Work with your scrum master to assign a deadline that feels reasonable. Also, gauge the tickets difficulty in the form of story points. Story points are used to estimate the difficulty of implementing a given user story, which is an abstract measure of effort required to implement it. In simple terms, a story point is a number that tells the team about the difficulty level of the story. Difficulty could be related to complexities, risks, and efforts involved [2]. As for testing, each ticket must have a given when then acceptance criteria. Furthermore, these criteria should also appear in the test files relevant to the feature.
 
-
+[1] https://www.heady.io/blog/foundations-of-agile-ticket-writing-a-4-part-series#
+[2] https://www.visual-paradigm.com/scrum/what-is-story-point-in-agile/
