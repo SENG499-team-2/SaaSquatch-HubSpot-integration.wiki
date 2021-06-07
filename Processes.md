@@ -62,6 +62,8 @@ Take ownership of the task and the deadline. Work with your scrum master to assi
 
 ## Pull Requests
 
+Have submitter merge.
+
 ### Main Branch
 
 Steps for making a pull request:
