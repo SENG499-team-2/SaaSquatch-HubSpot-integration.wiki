@@ -12,10 +12,10 @@ When writing a Trello follow these steps:
 4. if you area assigned a ticket you are responsible for its completion by the assigned deadline. Ensure that it is in the doing column and that your scrum master is notified if you need, there are blockers, or you wont complete the ticket on schedule.
 
 ### Terms
--**Acceptance Criteria** contains the user stories written in Gherkin syntax associated with the ticket
--**Priority** in ascending order can be **Low**, **Medium**, **High**, **Critical**
--**Estimation** estimate for the ticket in Story points
--**Critical** is a special priority that means the ticket must be completed ASAP
+* **Acceptance Criteria** contains the user stories written in Gherkin syntax associated with the ticket
+* **Priority** in ascending order can be **Low**, **Medium**, **High**, **Critical**
+* **Estimation** estimate for the ticket in Story points
+* **Critical** is a special priority that means the ticket must be completed ASAP
 
 ### Adding A Ticket In The Middle Of A Sprint
 
