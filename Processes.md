@@ -64,7 +64,7 @@ Steps for making a pull request:
 
 Steps for merging a pull request:
 1. Have the Scrum master and at least one other developer review and accept the changes
-2. The second developer to review the request merges in the changes
+2. The last developer to review the request merges in the changes
 3. The developer who merged in the request then moves the associated Trello card to Done
 
 ### Team Level
@@ -74,6 +74,9 @@ Steps for making a pull request:
 2. Add a Trello card with the appropriate team label to the blocked list detailing the request
 
 Steps for merging a pull request:
+1. Have at least one other developer on your team review the request
+2. The last developer to review can then merge the request into the team's branch
+3. The developer who merged the request then moves the associated Trello card to done
 
 ## Git Branching Model
 
@@ -86,6 +89,8 @@ If a conflict does occur, the team that tried to merge will try to resolve the c
 The main branch is never to be left in a state that is known to have conflicts. If the conflict cannot be resolved the main branch will be rolled back and the teams will meet to coordinate their items with each other.
 
 ### Team Branches
+
+Each team should have one main branch with the name of their team. For example, *Frontend* would have a branch *frontend*.
 
 Every team will have one branch with the same name as their team. If at the end of a Sprint a team is dissolved or renamed, their branch is to be merged into the main branch and deleted.
 
