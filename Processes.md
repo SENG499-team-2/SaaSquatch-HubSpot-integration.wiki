@@ -26,7 +26,7 @@ If the ticket is not urgent it can be estimated and assigned at the next sprint 
 If you discover a ticket you've been given is too large to be captured by one card, break down the tickets into as many cards as needed and coordinate with you Scrum master to assign and prioritize the tickets.
 
 ## Ticket Estimation
-We'll use [Story points](https://www.scrum-tips.com/agile/scrum-agile/scrumtheory/definition-story-points/) for ticket estimation. We'll use the fibonacci numbers: 1, 2, 3, 5, 8, etc.. When using story points consider the following 3 factors when making an estimate:
+We'll use [Story points](https://www.scrum-tips.com/agile/scrum-agile/scrumtheory/definition-story-points/) for ticket estimation. We'll use the fibonacci numbers: 1, 2, 3, 5, 8 where 8 is the maximum. If a card is larger than 8 consider breaking the ticket into smaller tickets. When using story points consider the following 3 factors when making an estimate:
 
 * Complexity
 * Uncertainty
@@ -62,41 +62,20 @@ Take ownership of the task and the deadline. Work with your scrum master to assi
 
 ## Pull Requests
 
-Have submitter merge.
-
 ### Main Branch
 
 Steps for making a pull request:
 1. Submit the pull request
-2. Add a Trello card labelled 'Whole Team' to the blocked list detailing the request
+2. Add a Trello card labelled 'Whole Team' to the **In Review** list detailing the request
 
 Steps for merging a pull request:
 1. Have the Scrum master and at least one other developer review and accept the changes
-2. The last developer to review the request merges in the changes
+2. Once the request is approved the developer who submitted the pull request merges their branch into main
 3. The developer who merged in the request then moves the associated Trello card to Done
-
-### Team Level
-
-Steps for making a pull request:
-1. Submit the pull request
-2. Add a Trello card with the appropriate team label to the blocked list detailing the request
-
-Steps for merging a pull request:
-1. Have at least one other developer on your team review the request
-2. The last developer to review can then merge the request into the team's branch
-3. The developer who merged the request then moves the associated Trello card to done
 
 ## Git Branching Model
 
-### The Main Branch
-
-The main branch contains the latest release of our project. The main branch should not be left in a broken state. Instead if the build is broken and cannot be repaired, then the main branch is to be rolled back.
-
-### Team Branches
-
-Each team should have one main branch with the name of their team. For example, **Frontend** would have a branch **frontend**.
-
-Team members can then have their own branches with the naming pattern **teamname-teammembername**. For example, if **Jacob** was on the **midstack** team his branch name would be **midstack-jacob**. However, this is not required if instead teams want to work in a trunk based format with their team branch.
+We are using trunk based development. Each developer creates a branch for the feature they are working on. Pull requests are then submitted to the main branch. Whether or not a branch is deleted after is up to the developer who submitted the pull request.
 
 ## Stand Up
 Team members need to answer the following three questions for every stand up:
