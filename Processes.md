@@ -88,7 +88,7 @@ The main branch contains the latest release of our project. The main branch shou
 
 Each team should have one main branch with the name of their team. For example, **Frontend** would have a branch **frontend**.
 
-Team members can then have their own branches with the naming pattern **teamname-teammembername**. For example, if **Jacob** was on the **midstack** team his branch name would be **midstack-jacob**.
+Team members can then have their own branches with the naming pattern **teamname-teammembername**. For example, if **Jacob** was on the **midstack** team his branch name would be **midstack-jacob**. However, this is not required if instead team's want to work in a trunk based format with their team branch.
 
 ## Stand Up
 Team members need to answer the following three questions for every stand up:
