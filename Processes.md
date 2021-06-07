@@ -58,12 +58,14 @@ Take ownership of the task and the deadline. Work with your scrum master to assi
 
 ### Main Branch
 
-All pull requests into the main branch must be reviewed by at least two developers. 
+Steps for making a pull request:
+1. Submit the pull request
+2. Add a Trello card labelled 'Whole Team' to the blocked list detailing the request
 
-If you are the second person to review a pull request and you have no concerns then accept the pull request.
-If you do have concerns reject the changes and add a comment describing your concern.
-
-Scrum masters should coordinate with their teams when they are ready to make a pull request to the main branch. Anyone can check changes into the main branch and pull requests should be reviewed within two days of them being posted.
+Steps for merging a pull request:
+1. Have the Scrum master and at least one other developer review and accept the changes
+2. The second developer to review the request merges in the changes
+3. The developer who merged in the request then moves the associated Trello card to Done
 
 ### Team Level
 
