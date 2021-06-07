@@ -69,7 +69,11 @@ Steps for merging a pull request:
 
 ### Team Level
 
-When a developer finishes a feature on their branch they submit a pull request to their team's branch. Then at least one other developer on that team will review and check in those changes.
+Steps for making a pull request:
+1. Submit the pull request
+2. Add a Trello card with the appropriate team label to the blocked list detailing the request
+
+Steps for merging a pull request:
 
 ## Git Branching Model
 
