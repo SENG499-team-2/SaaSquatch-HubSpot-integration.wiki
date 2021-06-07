@@ -90,11 +90,9 @@ The main branch is never to be left in a state that is known to have conflicts. 
 
 ### Team Branches
 
-Each team should have one main branch with the name of their team. For example, *Frontend* would have a branch *frontend*.
+Each team should have one main branch with the name of their team. For example, **Frontend** would have a branch **frontend**.
 
-Every team will have one branch with the same name as their team. If at the end of a Sprint a team is dissolved or renamed, their branch is to be merged into the main branch and deleted.
-
-Each member will checkout their own branch from the team branch. Frequent integration is encouraged as it will help with integrate all of the team branches.
+Team members can then have their own branches with the naming pattern **teamname-teammembername**.
 
 ## Stand Up
 Team members need to answer the following three questions for every stand up:
