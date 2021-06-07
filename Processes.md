@@ -92,7 +92,7 @@ The main branch is never to be left in a state that is known to have conflicts. 
 
 Each team should have one main branch with the name of their team. For example, **Frontend** would have a branch **frontend**.
 
-Team members can then have their own branches with the naming pattern **teamname-teammembername**.
+Team members can then have their own branches with the naming pattern **teamname-teammembername**. For example, if **Jacob** was on the **midstack** team his branch name would be **midstack-jacob**.
 
 ## Stand Up
 Team members need to answer the following three questions for every stand up:
