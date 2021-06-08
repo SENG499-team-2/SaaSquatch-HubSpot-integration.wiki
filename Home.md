@@ -5,6 +5,7 @@ The Wiki contains details about the integrations functionality and our processes
 Contains the following topics:
 * [Technologies](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Integration#technologies)
 * [Features](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Integration#features)
+* [Frontend Mockups](https://www.figma.com/file/zPnGUrY5a53VoKfIiK5PKI/Login?node-id=0%3A1)
 
 ## Processes
 Contains the following topics:
