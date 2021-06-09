@@ -7,10 +7,9 @@ Demo criteria:
 2. Quality of the implementation 5%
 3. Size and challenge of the implmentation 5%
 4. Presentation
-
-   a. Before state is explained 2%
-   b. Issue/feature is clearly described 2%
-   c. Code is merged in 1%
+   1. Before state is explained 2%
+   2. Issue/feature is clearly described 2%
+   3. Code is merged in 1%
 
 ## Writing Trello Cards
 
