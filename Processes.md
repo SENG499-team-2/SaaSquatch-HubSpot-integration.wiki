@@ -1,6 +1,16 @@
 # Introduction
 The Processes page has everything related to SENG 499 Team 2's development process.
 
+## Demo
+Demo criteria:
+1. Implementation resolves the issue(s) 5%
+2. Quality of the implementation 5%
+3. Size and challenge of the implmentation 5%
+4. Presentation
+ a. Before state is explained 2%
+ b. Issue/feature is clearly described 2%
+ c. Code is merged in 1%
+
 ## Writing Trello Cards
 
 Trello cards are used for tracking tickets which are actionable items that are to be completed by team members.
