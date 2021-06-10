@@ -24,6 +24,7 @@ For sending http/https requests:
 
 ### Connecting to Hubspot
 The user must give the integration permission to make authenticated API requests to their Hubspot account. To do this the user:
+
 0. Enable Hubspot integration inside SaaSquatch
 1. User signs in to Hubspot from the SaaSquatch integration page
 2. Chooses the Hubspot account they want to allow the integration to access 
