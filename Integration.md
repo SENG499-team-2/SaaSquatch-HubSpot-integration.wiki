@@ -23,14 +23,16 @@ For sending http/https requests:
 ## OAuth
 
 ### Connecting to Hubspot
-The user must give the integration permission to access their Hubspot account. To do this the user:
+The user must give the integration permission to make authenticated API requests to their Hubspot account. To do this the user:
+0. Enable Hubspot integration inside SaaSquatch
+1. User signs in to Hubspot from the SaaSquatch integration page
+2. Chooses the Hubspot account they want to allow the integration to access 
+4. Verifies that they agree with the integration accessing their account in Husbpot
+5. TBD: Where the user is redirected. 
 
-1. Opens the Hubspot sign-in page from SaaSquatch integrations
-2. Signs in to their Hubspot account
-3. Chooses what accounts they want to allow the integration to access
-4. Is then redirected to the specified page
+After a user has authorized the integration to access their account the following takes place:
+The integration stores an access token and a refresh token. The access token is used by the integration to make authenticated API calls to Hubspot and expires after 6 hours. The refresh token is used by the integration to get new access tokens. The refresh token can be used to get new access tokens indefinitely until the integration is uninstalled by the user from their Hubspot account.   
 
-After a user has authenticated the SaaSquatch integration, the integration stores a token. The token is used for authentication and expires every 6 hours. If the user revokes the integrations access, then the token will fail to be refreshed the next time it expires.
 
 ### Connecting to SaaSquatch
 The user must give the integration permisstion to access SaaSquatch. To do this the user:
@@ -38,6 +40,14 @@ The user must give the integration permisstion to access SaaSquatch. To do this 
 1. Enable the integration in SaaSquatch integrations
 
 Now the integration can use the client id and client secret to obtain access tokens.
+
+### Disconnecting from Hubspot 
+A user can disconnect the integration from their Hubspot account. See ([How to uninstall integration from Hubspot]. 
+
+Disconnecting the integration from Hubspot has the following implications:
+
+1. The refresh token stored by the integration is revoked and can't be used to receive new access tokens. 
+2. The current access token can continue to be used to make authenticated API calls to Hubspot. 
 
 ## Testing
 * Cucumber
