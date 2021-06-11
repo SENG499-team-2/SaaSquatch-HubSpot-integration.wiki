@@ -12,8 +12,10 @@ Contains the following topics:
 
 ## Processes
 Contains the following topics:
+* [Demo](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Processes#demo)
 * [Writing Trello Cards](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Processes#writing-trello-cards)
 * [Ticket Estimation](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Processes#ticket-estimation)
+* [Writing Agile Tickets](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Processes#writing-agile-tickets-1)
 * [Pull Requests](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Processes#pull-requests)
 * [Git Branching Model](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Processes#git-branching-model)
 * [Stand up](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Processes#stand-up)
