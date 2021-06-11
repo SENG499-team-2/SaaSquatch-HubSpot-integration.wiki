@@ -6,9 +6,9 @@ Contains the following topics:
 * [Features](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Integration#features)
 * [Technologies](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Integration#technologies)
 * [Frontend](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Integration#frontend)
-* [Backend] (https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Integration#backend)
-* [Oauth] (https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Integration#oauth)
-* [Testing] (https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Integration#testing)
+* [Backend](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Integration#backend)
+* [Oauth](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Integration#oauth)
+* [Testing](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Integration#testing)
 
 ## Processes
 Contains the following topics:
