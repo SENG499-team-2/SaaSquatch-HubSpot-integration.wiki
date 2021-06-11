@@ -6,13 +6,11 @@ A layout of the integration can be found [here](https://drive.google.com/file/d/
 # Features
 User stories for features are available in the `/features` directory as Cucumber feature files.
 
-# Technologies
-
-## Frontend
+# Frontend
 * React
 * Typescript
 
-## Backend
+# Backend
 * Node.js
 * Express
 * Typescript
@@ -20,7 +18,7 @@ User stories for features are available in the `/features` directory as Cucumber
 For sending http/https requests:
 * Axios
 
-## OAuth
+# OAuth
 
 ### Connecting to Hubspot
 The user must give the integration permission to make authenticated API requests to their Hubspot account. To do this the user:
@@ -42,7 +40,7 @@ The user must give the integration permisstion to access SaaSquatch. To do this 
 
 Now the integration can use the client id and client secret to obtain access tokens.
 
-### Disconnecting from Hubspot 
+## Disconnecting from Hubspot 
 A user can disconnect the integration from their Hubspot account. See [How to uninstall integration from Hubspot](https://knowledge.hubspot.com/integrations/how-do-i-uninstall-an-integration-in-hubspot#:~:text=In%20your%20HubSpot%20account%2C%20click,dropdown%20menu%20and%20select%20Disconnect.)
 
 Disconnecting the integration from Hubspot has the following implications:
@@ -50,5 +48,5 @@ Disconnecting the integration from Hubspot has the following implications:
 1. The refresh token stored by the integration is revoked and can't be used to receive new access tokens. 
 2. The current access token can continue to be used to make authenticated API calls to Hubspot. 
 
-## Testing
+# Testing
 * Cucumber
