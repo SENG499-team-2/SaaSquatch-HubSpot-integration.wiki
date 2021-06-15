@@ -101,7 +101,7 @@ Synchronous stand up sessions are held on Monday, Wednesday, and Friday. The mee
 Asynchronous stand up are held on Tuesday and Thursday as these days do not have synchronous stand up sessions. Luciano will start the thread in Slack on these days and other team members will reply with their answers.
 
 ## Use Webhooks Locally Using ngrok
-[ngrok](https://dashboard.ngrok.com/) allows you to redirect traffic from a public domain to a local web server port.
+[ngrok](https://dashboard.ngrok.com/) allows you to redirect traffic from a public domain to a local web server port. This is only for development testing. Please be careful redirecting traffic this way as ngrok is a third party app.
 
 ### Setup
 1. Install and unzip ngrok: https://dashboard.ngrok.com/get-started/setup
