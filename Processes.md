@@ -107,7 +107,8 @@ Asynchronous stand up are held on Tuesday and Thursday as these days do not have
 1. Install and unzip ngrok: https://dashboard.ngrok.com/get-started/setup
 2. Expose port `./ngrok http 8000`
 3. Subscribe listed forwarding address to webhook for HubSpot through UI. App settings -> Webhooks. Add ngrok URL to subscribe with `/hubspot-webhook` to path. Make sure to activate this subscription.
-4. Subscribe listed forwarding address to webhook for SaaSquatch through UI. Subscribe the ngrok URL with `/hubspot-webhook` appended to path.
+4. Add the subscription URL to the environment variable `HUBSPOT_WEBHOOK_URI`.
+5. Subscribe listed forwarding address to webhook for SaaSquatch through UI. Subscribe the ngrok URL with `/hubspot-webhook` appended to path.
 
 Note: ngrok will reset the path after 2 hours or if you quit and restart it. The subsribed webhook will need to be updated each time.
 
