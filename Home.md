@@ -9,6 +9,13 @@ Goals ordered by priority:
 3. When contact/user is created in Hubspot/SaaSquatch then they are created in the opposite application
 4. Synchronisation between Hubspot/SaaSquatch can be enabled/disabled
 
+What has been completed:
+1. Setup testing for the Sprint
+* `jest-cucumber` is setup for writing tests
+2. Move front end into Storybook accompanied by feature files using Gherkin syntax
+3. When contact/user is created in Hubspot/SaaSquatch then they are created in the opposite application
+4. Synchronisation between Hubspot/SaaSquatch can be enabled/disabled
+
 ## Integrations
 Contains the following topics:
 * [Features](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Integration#features)
