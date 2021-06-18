@@ -1,6 +1,14 @@
 # Welcome to the SaaSquatch-HubSpot-integration wiki!
 The Wiki contains details about the integrations functionality and our processes.
 
+## Sprint 2 Goals:
+Goals ordered by priority:
+
+1. Setup testing for the Sprint
+2. Move front end into Storybook accompanied by feature files using Gherkin syntax
+3. When contact/user is created in Hubspot/SaaSquatch then they are created in the opposite application
+4. Synchronisation between Hubspot/SaaSquatch can be enabled/disabled
+
 ## Integrations
 Contains the following topics:
 * [Features](https://github.com/SENG499-team-2/SaaSquatch-HubSpot-integration/wiki/Integration#features)
