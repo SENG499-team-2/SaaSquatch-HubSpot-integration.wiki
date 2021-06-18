@@ -19,7 +19,6 @@ When writing a Trello follow these steps:
 1. Choose an appropriate template for the ticket you're writing
 2. Fill out the Description, Acceptance Criteria, Priority, and Estimation
 3. Place the card into the Backlog
-4. if you area assigned a ticket you are responsible for its completion by the assigned deadline. Ensure that it is in the doing column and that your scrum master is notified if you need, there are blockers, or you wont complete the ticket on schedule.
 
 ### Terms
 * **Acceptance Criteria** contains the user stories written in Gherkin syntax associated with the ticket
@@ -73,6 +72,12 @@ Take ownership of the task and the deadline. Work with your scrum master to assi
 ## Pull Requests
 
 ### Main Branch
+
+What a pull request needs:
+1. Include the sprint goal(s) relevant to the pull request's changes
+2. Include a link to the trello ticket related to the pull request
+3. A short description of what the pull request accomplishes or why it's necessary
+4. Recommended feedback for others to repond with
 
 Steps for making a pull request:
 1. Submit the pull request
