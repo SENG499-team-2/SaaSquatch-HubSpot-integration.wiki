@@ -12,6 +12,7 @@ Goals ordered by priority:
 What has been completed:
 1. Setup testing for the Sprint
 * `jest-cucumber` is setup for writing tests
+* Currently there are tests for backend and frontend
 2. Move front end into Storybook accompanied by feature files using Gherkin syntax
 3. When contact/user is created in Hubspot/SaaSquatch then they are created in the opposite application
 4. Synchronisation between Hubspot/SaaSquatch can be enabled/disabled
