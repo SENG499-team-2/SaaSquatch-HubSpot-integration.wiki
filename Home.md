@@ -15,7 +15,9 @@ What has been completed:
 * Currently there are tests for backend and frontend
 2. Move front end into Storybook accompanied by feature files using Gherkin syntax
 3. When contact/user is created in Hubspot/SaaSquatch then they are created in the opposite application
+* Able to react to incoming webhooks
 4. Synchronisation between Hubspot/SaaSquatch can be enabled/disabled
+* Endpoints created for GET and POST requests for configuration
 
 ## Integrations
 Contains the following topics:
