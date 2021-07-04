@@ -1,6 +1,14 @@
 # Welcome to the SaaSquatch-HubSpot-integration wiki!
 The Wiki contains details about the integrations functionality and our processes.
 
+## Sprint 3 Goals:
+1. Move integration frontend into iframe in SaaSquatch integration pane
+2. Enable/Disable between Hubspot <-> SaaSquatch using configuration settings
+3. Move frontend configuration pages into Storybook with Gherkin specs
+
+### What Has Been Completed
+
+
 ## Sprint 2 Goals:
 Goals ordered by priority:
 
