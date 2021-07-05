@@ -6,6 +6,12 @@ The Wiki contains details about the integrations functionality and our processes
 2. Enable/Disable between Hubspot <-> SaaSquatch using configuration settings
 3. Move frontend configuration pages into Storybook with Gherkin specs
 
+We want to be able to present Logan a vertical slice of the integration. The vertical slice requires:
+1. The frontend integration in the integration iframe
+2. The backend respecting configuration
+3. The backend syncing on a push basis
+4. Proper authentication methods used for getting information
+
 ### What Has Been Completed
 
 
