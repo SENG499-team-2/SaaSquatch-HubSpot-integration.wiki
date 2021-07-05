@@ -12,6 +12,8 @@ We want to be able to present Logan a vertical slice of the integration. The ver
 3. The backend syncing on a push basis
 4. Proper authentication methods used for getting information
 
+For marking we also want to be able to run the three user stories given at the beginning.
+
 ### What Has Been Completed
 
 
