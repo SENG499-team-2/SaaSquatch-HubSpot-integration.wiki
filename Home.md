@@ -7,10 +7,12 @@ The Wiki contains details about the integrations functionality and our processes
 3. Move frontend configuration pages into Storybook with Gherkin specs
 
 We want to be able to present Logan a vertical slice of the integration. The vertical slice requires:
-1. The frontend integration in the integration iframe
-2. The backend respecting configuration
-3. The backend syncing on a push basis
-4. Proper authentication methods used for getting information
+* Frontend UI in the iframe on SaaSquatch
+* Application is deployed to Heroku
+* Backend respects the main configuration options: syncing Hubspot -> SaaSquatch and Hubspot <- SaaSquatch
+* Backend syncs by responding to a webhook
+* Backend syncs when the integration is enabled
+* OAuth is used for retrieving data instead of the API keys
 
 For marking we also want to be able to run the three user stories given at the beginning.
 
