@@ -1,6 +1,13 @@
 # Welcome to the SaaSquatch-HubSpot-integration wiki!
 The Wiki contains details about the integrations functionality and our processes.
 
+## Sprint 4 Goals:
+1. Dynamically grab the tenant alias using the penpal iframe
+2. Use Hubspot OAuth authentication when interacting with Hubpspot API
+3. Use SaaSquatch auth0 authentication when interacting with the SaaSquatch API
+4. Use a token for frontend authentication so the browser must be verified before adjusting config
+5. Enforce a 1-1 relationship with Hubspot and SaaSquatch accounts
+
 ## Sprint 3 Goals:
 1. Move integration frontend into iframe in SaaSquatch integration pane
 2. Enable/Disable between Hubspot <-> SaaSquatch using configuration settings
