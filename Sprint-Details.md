@@ -8,6 +8,8 @@
 5. Enforce a 1-1 relationship with Hubspot and SaaSquatch accounts
 
 ## Sprint 3 Goals:
+### Goals ordered by priority:
+
 1. Move integration frontend into iframe in SaaSquatch integration pane
 2. Enable/Disable between Hubspot <-> SaaSquatch using configuration settings
 3. Move frontend configuration pages into Storybook with Gherkin specs
@@ -22,18 +24,15 @@ We want to be able to present Logan a vertical slice of the integration. The ver
 
 For marking we also want to be able to run the three user stories given at the beginning.
 
-### What Has Been Completed
-
-
 ## Sprint 2 Goals:
-Goals ordered by priority:
+### Goals ordered by priority:
 
 1. Setup testing for the Sprint
 2. Move front end into Storybook accompanied by feature files using Gherkin syntax
 3. When contact/user is created in Hubspot/SaaSquatch then they are created in the opposite application
 4. Synchronisation between Hubspot/SaaSquatch can be enabled/disabled
 
-What has been completed:
+### What has been completed:
 1. Setup testing for the Sprint
 * `jest-cucumber` is setup for writing tests
 * Currently there are tests for backend and frontend
