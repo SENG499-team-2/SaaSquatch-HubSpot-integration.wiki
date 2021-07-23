@@ -7,6 +7,14 @@
 4. Use a token for frontend authentication so the browser must be verified before adjusting config
 5. Enforce a 1-1 relationship with Hubspot and SaaSquatch accounts
 
+### Left to be completed:
+1. SaaSquatch auth0
+2. Database entry created after configuration is set
+3. Webhooks respond to configuration
+4. Switch SaaSquatch backend calls to GraphQL
+
+### Completed
+
 ## Sprint 3 Goals:
 ### Goals ordered by priority:
 
