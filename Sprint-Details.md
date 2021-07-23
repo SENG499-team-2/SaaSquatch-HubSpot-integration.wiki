@@ -14,6 +14,11 @@
 4. Switch SaaSquatch backend calls to GraphQL
 
 ### Completed
+1. Use Hubspot OAuth for Hubspot API calls
+2. Grab tenant alias from iframe
+3. DB schema is one-to-one
+4. Frontend uses a token to differentiate between browsers
+5. Grab the OAuth key from the database
 
 ## Sprint 3 Goals:
 ### Goals ordered by priority:
