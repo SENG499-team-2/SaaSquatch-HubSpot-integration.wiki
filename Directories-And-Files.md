@@ -41,3 +41,6 @@ Files such as `package.json` and `.gitignore` are not included as their function
 * `/production-build.sh` used for deployment to heroku
 * `/verify_build.sh` verifies the build by removing all node_modules, reinstalling them, running unit tests, and then deploying the build locally
 
+## /src
+* `database.ts` contains function definitions for the firebase application
+* `index.ts` the main entry point for our REST api
