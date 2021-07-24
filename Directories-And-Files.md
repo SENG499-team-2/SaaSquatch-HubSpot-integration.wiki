@@ -14,4 +14,4 @@ Contains:
 Contains:
 * `public` contains assets used in the web pages
 * `src` contains files and folders related to the react components
- * `assets` contains assets for react components
+a. `assets` contains assets for react components
