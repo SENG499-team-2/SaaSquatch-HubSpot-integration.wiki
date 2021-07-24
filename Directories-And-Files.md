@@ -22,5 +22,15 @@ Contains:
 Contains:
 * `public` contains assets used in the web pages
 * `src` contains files and folders related to the react components
+* `.storybook` contains files necessary for running storybook
 
 ### /frontend/src
+* `assets` contains assets for react components
+* `components` contains react components for the frontend
+* `features` contains `.feature` files for frontend functionality
+* `gherkin-add-on` contains files for adding Gherkin specs in Storybook
+* `stories` contains stories of components for storybook
+* `test` contains test files for unit testing
+* `types` contains files used for typing
+
+## Files
