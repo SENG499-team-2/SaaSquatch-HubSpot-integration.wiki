@@ -10,6 +10,14 @@ Contains:
 * `src` contains src files for the backend
 * `.husky` used for the [Husky](https://basarat.gitbook.io/typescript/intro-2/husky) tool
 
+### /src
+* `integration` contains various controllers related to interacting with Hubspot and SaaSquatch apis
+* `jest` contains a file for setting environment variables in jest
+* `mock` contains files with values for creating mock requests
+* `routes` containe files with various routes for the REST api
+* `test` contains unit test files executed using jest-cucumber
+* `Types` contains payload schemas
+
 ### /frontend
 Contains:
 * `public` contains assets used in the web pages
