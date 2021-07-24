@@ -43,11 +43,3 @@ Now the integration can use the client id and client secret to obtain access tok
 
 ## Disconnecting from Hubspot 
 A user can disconnect the integration from their Hubspot account. See [How to uninstall integration from Hubspot](https://knowledge.hubspot.com/integrations/how-do-i-uninstall-an-integration-in-hubspot#:~:text=In%20your%20HubSpot%20account%2C%20click,dropdown%20menu%20and%20select%20Disconnect.)
-
-Disconnecting the integration from Hubspot has the following implications:
-
-1. The refresh token stored by the integration is revoked and can't be used to receive new access tokens. 
-2. The current access token can continue to be used to make authenticated API calls to Hubspot. 
-
-# Testing
-* Cucumber
