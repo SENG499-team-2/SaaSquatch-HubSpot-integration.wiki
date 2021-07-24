@@ -34,3 +34,10 @@ Contains:
 * `types` contains files used for typing
 
 ## Files
+This section discusses key files in the project and their role in the integration.
+Files such as `package.json` and `.gitignore` are not included as their functionality is related to tools not the integration itself.
+
+### /
+* `/production-build.sh` used for deployment to heroku
+* `/verify_build.sh` verifies the build by removing all node_modules, reinstalling them, running unit tests, and then deploying the build locally
+
